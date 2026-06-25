@@ -3,10 +3,11 @@ import { DreamAirSEConfig, HeadsetType } from '../../../services/JsonFileDefines
 import { HeadsetSettingsComponent, HeadsetSettingsConfig } from '../headset-settings/headset-settings.component';
 import { PimaxLauncherComponent } from '../pimax-launcher/pimax-launcher.component';
 import { DriverSettingService } from '../../../services/driver-setting.service';
+import { MatIconModule } from '@angular/material/icon';
 
 @Component({
   selector: 'app-dream-air-se',
-  imports: [HeadsetSettingsComponent, PimaxLauncherComponent],
+  imports: [HeadsetSettingsComponent, PimaxLauncherComponent, MatIconModule],
   templateUrl: './dream-air-se.component.html',
   styleUrl: './dream-air-se.component.scss'
 })
